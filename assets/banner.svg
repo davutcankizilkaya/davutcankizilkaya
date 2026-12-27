@@ -53,7 +53,7 @@
   <text x="500" y="128" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="46" font-weight="800" letter-spacing="-0.8">Davut Can Kızılkaya</text>
 
   <!-- Subtitle -->
-  <text x="500" y="164" text-anchor="middle" fill="url(#accent)" font-family="Consolas, 'JetBrains Mono', monospace" font-size="16.5" font-weight="700" letter-spacing="1.6">SOFTWARE ENGINEERING  •  WEB &amp; GAME DEV  •  INTERACTIVE ARCADE</text>
+  <text x="500" y="164" text-anchor="middle" fill="url(#accent)" font-family="Consolas, 'JetBrains Mono', monospace" font-size="15.5" font-weight="700" letter-spacing="1.4">AI, SYSTEMS &amp; WEB DEV  •  C++ • C# • PYTHON  •  INTERACTIVE ARCADE</text>
 
   <!-- 4 Clean Vector Feature Pills (Zero OS Emoji Issues) -->
   <g font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#e2e8f0">
