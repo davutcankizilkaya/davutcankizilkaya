@@ -1,100 +1,92 @@
 <div align="center">
   <a href="https://davutcankizilkaya.github.io/-Highlights/">
-    <img src="./assets/banner.svg" alt="Davut Can Kızılkaya - Highlights & Interactive Arcade" width="100%" />
+    <img src="./assets/banner.svg" alt="Davut Can Kızılkaya — Computer Engineer & Interactive Arcade" width="100%" />
   </a>
 
-  <br />
-  <br />
+  <br /><br />
 
   <a href="https://davutcankizilkaya.github.io/-Highlights/">
-    <img src="https://img.shields.io/badge/🎮_İNTERAKTİF_GİRİŞ_EKRANI_VE_OYUN_SALONU-CANLI_OYNA-10b981?style=for-the-badge&logo=gamepad&logoColor=white" alt="İnteraktif Giriş Ekranı ve Oyun Salonu" height="42" />
+    <img src="./assets/arcade-cta.svg" alt="İnteraktif Giriş Ekranı ve 4 Oyunlu Arcade Salonu - Canlı Oyna" width="100%" />
   </a>
 
-  <br />
-  <br />
+  <br /><br />
 
   <a href="https://dckbiografi.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolyo-dckbiografi.vercel.app-38bdf8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolyo" />
+    <img src="./assets/btn-portfolio.svg" alt="Portfolyo Sitesi" height="40" />
   </a>
-  <a href="https://www.linkedin.com/in/davut-can-kızılkaya-0aa9a6354/">
-    <img src="https://img.shields.io/badge/LinkedIn-Davut_Can_Kızılkaya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  &nbsp;
+  <a href="https://www.linkedin.com/in/davut-can-k%C4%B1z%C4%B1lkaya-0aa9a6354/">
+    <img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="40" />
   </a>
+  &nbsp;
   <a href="https://instagram.com/d.kizilkaya50">
-    <img src="https://img.shields.io/badge/Instagram-@d.kizilkaya50-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="./assets/btn-instagram.svg" alt="Instagram" height="40" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=davutcankizilkaya&label=Ziyaretçi&color=8b5cf6&style=for-the-badge" alt="Profil Ziyaretçi Sayısı" />
+  <br /><br />
+  <img src="https://komarev.com/ghpvc/?username=davutcankizilkaya&label=PROFILE+VIEWS&color=8b5cf6&style=for-the-badge" alt="Profile Views" />
 </div>
 
----
+<br />
 
-## 👋 Hakkımda
-
-Merhaba! Ben **Davut Can Kızılkaya**, Zonguldak'ta yaşayan bir **Bilgisayar Mühendisiyim**.  
-Yazılım geliştirme, nesne tabanlı programlama, web teknolojileri ve oyun geliştirme üzerine projeler üretiyorum.
-
-- 🌐 **Kişisel Portfolyo & Özgeçmiş:** [dckbiografi.vercel.app](https://dckbiografi.vercel.app)
-- 🎮 **Canlı Highlights & Oyun Salonu:** [davutcankizilkaya.github.io/-Highlights](https://davutcankizilkaya.github.io/-Highlights/)
-- 📍 **Konum:** Zonguldak, Türkiye
-
----
-
-## 🎮 İnteraktif Oyun Menüsü (Tarayıcıda Hemen Oyna!)
-
-Ziyaretçilerim için hazırladığım modern giriş ekranında **4 farklı oynanabilir mini oyun** yer alıyor. Rekorların tarayıcında otomatik olarak saklanır!
-
-| Oyun | Açıklama | Kontroller |
-| :--- | :--- | :--- |
-| **🐍 Neon Yılan (Snake)** | Klasik yılan oyununun neon efektli ve hız seçenekli versiyonu | Ok Tuşları / `WASD` / Dokunmatik |
-| **🧱 Tuğla Kırma (Breakout)** | Neon tuğlaları kır, topu yakala ve bonus puan topla | Fare / `A`-`D` / Ok Tuşları |
-| **🧠 Hafıza Matrisi** | Programlama & teknoloji kartlarını en az hamlede eşleştir | Tıklama / Dokunmatik |
-| **⚡ Refleks Arenası** | 20 saniye içinde beliren hedefleri vur ve kombo yap | Fare / Dokunmatik |
-
-👉 **[Oyun Salonunu Aç ve Oynamaya Başla →](https://davutcankizilkaya.github.io/-Highlights/#arcade)**
-
----
-
-## ⚡ Diller & Teknolojiler
+## Developer Profile
 
 <div align="center">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
+  <img src="./assets/terminal.svg" alt="Davut Can Kızılkaya Developer Terminal" width="100%" />
 </div>
 
----
+<br />
 
-## 🚀 Öne Çıkan Depolarım
+## Tech Stack & Engineering Focus
 
-| Proje | Açıklama | Link |
-| :--- | :--- | :--- |
-| **dckbiografi** | Bilgisayar Mühendisi kişisel portfolyo ve özgeçmiş sitesi | [İncele ↗](https://github.com/davutcankizilkaya/dckbiografi) |
-| **NesneDayaliProgramlama** | Nesne tabanlı programlama prensipleri ve uygulamaları | [İncele ↗](https://github.com/davutcankizilkaya/NesneDayaliProgramlama) |
-| **Python_Calisma** | Python algoritma ve çalışma örneklerim | [İncele ↗](https://github.com/davutcankizilkaya/Python_Calisma) |
-| **Cpp_ornekleri** | C++ programlama örnekleri | [İncele ↗](https://github.com/davutcankizilkaya/Cpp_ornekleri) |
-| **HTML_ornekler** | HTML5 ve web arayüz örneklerim | [İncele ↗](https://github.com/davutcankizilkaya/HTML_ornekler) |
+<div align="center">
+  <img src="./assets/tech-stack.svg" alt="Core Tech Stack" width="100%" />
+</div>
 
----
+<br />
 
-## 🐍 GitHub Katkı Yılanı (Contribution Snake)
+## Interactive Arcade Menu
+
+Tarayıcıda doğrudan oynanabilen, rekor kayıtlı ve mobil uyumlu **4 oyunlu interaktif giriş ekranı**:
+
+| Oyun | Tür | Kontroller | Canlı Link |
+| :--- | :--- | :--- | :--- |
+| **Neon Yılan** | Klasik Snake (3 Hız Modu) | Ok Tuşları / `WASD` / D-Pad | [Hemen Oyna →](https://davutcankizilkaya.github.io/-Highlights/#arcade) |
+| **Tuğla Kırma** | Neon Breakout (3 Can) | Fare / `A`-`D` / Ok Tuşları | [Hemen Oyna →](https://davutcankizilkaya.github.io/-Highlights/#arcade) |
+| **Hafıza Matrisi** | 4×4 Teknoloji Kart Eşleştirme | Tıklama / Dokunmatik | [Hemen Oyna →](https://davutcankizilkaya.github.io/-Highlights/#arcade) |
+| **Refleks Arenası** | 20 sn Kombo Hedef Testi | Fare / Dokunmatik | [Hemen Oyna →](https://davutcankizilkaya.github.io/-Highlights/#arcade) |
+
+<br />
+
+## Featured Repositories
+
+| Proje | Alan | Açıklama | Bağlantı |
+| :--- | :--- | :--- | :--- |
+| **`dckbiografi`** | `Portfolio` | Bilgisayar Mühendisi kişisel portfolyo ve özgeçmiş web sitesi | [Repoyu Aç ↗](https://github.com/davutcankizilkaya/dckbiografi) |
+| **`-Highlights`** | `Interactive` | Modern giriş ekranı, GitHub Pages Arcade ve katkı yılanı | [Repoyu Aç ↗](https://github.com/davutcankizilkaya/-Highlights) |
+| **`NesneDayaliProgramlama`** | `OOP` | Nesne tabanlı programlama prensipleri ve uygulamalı örnekler | [Repoyu Aç ↗](https://github.com/davutcankizilkaya/NesneDayaliProgramlama) |
+| **`Python_Calisma`** | `Python` | Python algoritmaları, veri yapıları ve çalışma örnekleri | [Repoyu Aç ↗](https://github.com/davutcankizilkaya/Python_Calisma) |
+| **`Cpp_ornekleri`** | `C++` | C++ ile algoritma ve sistem programlama örnekleri | [Repoyu Aç ↗](https://github.com/davutcankizilkaya/Cpp_ornekleri) |
+| **`HTML_ornekler`** | `Web` | HTML5 sayfa düzenleri ve frontend arayüz denemeleri | [Repoyu Aç ↗](https://github.com/davutcankizilkaya/HTML_ornekler) |
+
+<br />
+
+## Contribution Snake
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/davutcankizilkaya/-Highlights/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/davutcankizilkaya/-Highlights/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/davutcankizilkaya/-Highlights/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/davutcankizilkaya/-Highlights/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
 </div>
 
----
+<br />
 
-## 📊 GitHub İstatistiklerim
+## GitHub Activity & Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=davutcankizilkaya&show_icons=true&theme=tokyonight&hide_border=true" alt="Davut Can Kızılkaya GitHub Stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=davutcankizilkaya&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="170" />
-  <br />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=davutcankizilkaya&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=davutcankizilkaya&theme=tokyo-night&hide_border=true&area=true&bg_color=080d1a&color=38bdf8&line=10b981&point=f8fafc" alt="GitHub Activity Graph" width="100%" />
+  <br /><br />
+  <img src="https://github-readme-stats.vercel.app/api?username=davutcankizilkaya&show_icons=true&theme=tokyonight&bg_color=080d1a&hide_border=true" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=davutcankizilkaya&layout=compact&theme=tokyonight&bg_color=080d1a&hide_border=true" alt="Top Languages" height="165" />
 </div>

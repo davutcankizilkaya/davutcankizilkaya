@@ -1,57 +1,86 @@
-<svg width="1000" height="260" viewBox="0 0 1000 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1000" height="270" viewBox="0 0 1000 270" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1000" y2="260" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#060913"/>
-      <stop offset="50%" stop-color="#0d172a"/>
-      <stop offset="100%" stop-color="#091326"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1000" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="50%" stop-color="#0b1326"/>
+      <stop offset="100%" stop-color="#070e1f"/>
     </linearGradient>
-    <linearGradient id="accent" x1="120" y1="60" x2="880" y2="200" gradientUnits="userSpaceOnUse">
+    <linearGradient id="accent" x1="100" y1="40" x2="900" y2="230" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#38bdf8"/>
       <stop offset="50%" stop-color="#10b981"/>
       <stop offset="100%" stop-color="#8b5cf6"/>
     </linearGradient>
-    <radialGradient id="glow1" cx="20%" cy="20%" r="55%">
+    <radialGradient id="glowL" cx="18%" cy="22%" r="52%">
       <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow2" cx="85%" cy="80%" r="55%">
+    <radialGradient id="glowR" cx="84%" cy="80%" r="52%">
       <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.24"/>
       <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
     </radialGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#38bdf8" stroke-opacity="0.06" stroke-width="1"/>
     </pattern>
+    <style>
+      .pulse { animation: pulseAnim 2.2s ease-in-out infinite; transform-origin: 356px 50px; }
+      @keyframes pulseAnim {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(1.35); }
+      }
+      .scan { animation: scanLine 5s ease-in-out infinite; }
+      @keyframes scanLine {
+        0%, 100% { opacity: 0.35; }
+        50% { opacity: 0.9; }
+      }
+    </style>
   </defs>
 
-  <rect width="1000" height="260" rx="20" fill="url(#bg)"/>
-  <rect width="1000" height="260" rx="20" fill="url(#grid)"/>
-  <rect width="1000" height="260" rx="20" fill="url(#glow1)"/>
-  <rect width="1000" height="260" rx="20" fill="url(#glow2)"/>
-  <rect x="1.5" y="1.5" width="997" height="257" rx="19" stroke="url(#accent)" stroke-opacity="0.45" stroke-width="2"/>
+  <rect width="1000" height="270" rx="20" fill="url(#bg)"/>
+  <rect width="1000" height="270" rx="20" fill="url(#grid)"/>
+  <rect width="1000" height="270" rx="20" fill="url(#glowL)"/>
+  <rect width="1000" height="270" rx="20" fill="url(#glowR)"/>
+  <rect x="1.5" y="1.5" width="997" height="267" rx="19" stroke="url(#accent)" stroke-opacity="0.45" stroke-width="1.8"/>
+
+  <!-- Top accent line -->
+  <rect x="280" y="1.5" width="440" height="2.5" rx="1.25" fill="url(#accent)" class="scan"/>
 
   <!-- Status Pill -->
-  <rect x="355" y="34" width="290" height="30" rx="15" fill="#10b981" fill-opacity="0.14" stroke="#10b981" stroke-opacity="0.45"/>
-  <circle cx="378" cy="49" r="4.5" fill="#10b981"/>
-  <text x="508" y="54" text-anchor="middle" fill="#6ee7b7" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="0.6">COMPUTER ENGINEER • TÜRKİYE</text>
+  <rect x="332" y="35" width="336" height="30" rx="15" fill="#10b981" fill-opacity="0.12" stroke="#10b981" stroke-opacity="0.45"/>
+  <circle cx="356" cy="50" r="4.5" fill="#10b981" class="pulse"/>
+  <text x="508" y="55" text-anchor="middle" fill="#6ee7b7" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1">COMPUTER ENGINEER  •  ZBEÜ  •  TÜRKİYE</text>
 
-  <!-- Main Name -->
-  <text x="500" y="128" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.5">Davut Can Kızılkaya</text>
+  <!-- Main Heading -->
+  <text x="500" y="128" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="46" font-weight="800" letter-spacing="-0.8">Davut Can Kızılkaya</text>
 
   <!-- Subtitle -->
-  <text x="500" y="166" text-anchor="middle" fill="url(#accent)" font-family="Consolas, JetBrains Mono, monospace" font-size="18" font-weight="700" letter-spacing="1.2">HIGHLIGHTS  •  PORTFOLIO  •  INTERACTIVE ARCADE</text>
+  <text x="500" y="164" text-anchor="middle" fill="url(#accent)" font-family="Consolas, 'JetBrains Mono', monospace" font-size="16.5" font-weight="700" letter-spacing="1.6">SOFTWARE ENGINEERING  •  WEB &amp; GAME DEV  •  INTERACTIVE ARCADE</text>
 
-  <!-- Bottom Accent Pills -->
-  <g font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#cbd5e1">
-    <rect x="195" y="196" width="142" height="30" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.35"/>
-    <text x="266" y="216" text-anchor="middle">🐍 Neon Yılan</text>
+  <!-- 4 Clean Vector Feature Pills (Zero OS Emoji Issues) -->
+  <g font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#e2e8f0">
+    <!-- Pill 1: Snake -->
+    <rect x="172" y="198" width="152" height="34" rx="11" fill="#0f172a" stroke="#10b981" stroke-opacity="0.45"/>
+    <path d="M192 220 C192 213 200 213 200 215 C200 217 208 217 208 210" stroke="#10b981" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+    <circle cx="208" cy="210" r="2.2" fill="#6ee7b7"/>
+    <text x="260" y="219" text-anchor="middle">Neon Yılan</text>
 
-    <rect x="351" y="196" width="142" height="30" rx="10" fill="#0f172a" stroke="#10b981" stroke-opacity="0.35"/>
-    <text x="422" y="216" text-anchor="middle">🧱 Tuğla Kırma</text>
+    <!-- Pill 2: Breakout -->
+    <rect x="338" y="198" width="152" height="34" rx="11" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <rect x="354" y="209" width="10" height="5" rx="1.5" fill="#38bdf8"/>
+    <rect x="366" y="209" width="10" height="5" rx="1.5" fill="#8b5cf6"/>
+    <rect x="358" y="217" width="14" height="3.5" rx="1.5" fill="#e2e8f0"/>
+    <text x="426" y="219" text-anchor="middle">Tuğla Kırma</text>
 
-    <rect x="507" y="196" width="142" height="30" rx="10" fill="#0f172a" stroke="#8b5cf6" stroke-opacity="0.35"/>
-    <text x="578" y="216" text-anchor="middle">🧠 Hafıza Matrisi</text>
+    <!-- Pill 3: Memory -->
+    <rect x="504" y="198" width="152" height="34" rx="11" fill="#0f172a" stroke="#8b5cf6" stroke-opacity="0.45"/>
+    <rect x="520" y="208" width="7" height="7" rx="1.5" fill="#8b5cf6"/>
+    <rect x="529" y="208" width="7" height="7" rx="1.5" stroke="#c4b5fd" stroke-width="1.3"/>
+    <rect x="520" y="217" width="7" height="7" rx="1.5" stroke="#c4b5fd" stroke-width="1.3"/>
+    <rect x="529" y="217" width="7" height="7" rx="1.5" fill="#38bdf8"/>
+    <text x="593" y="219" text-anchor="middle">Hafıza Matrisi</text>
 
-    <rect x="663" y="196" width="142" height="30" rx="10" fill="#0f172a" stroke="#f43f5e" stroke-opacity="0.35"/>
-    <text x="734" y="216" text-anchor="middle">⚡ Refleks Testi</text>
+    <!-- Pill 4: Reflex -->
+    <rect x="670" y="198" width="152" height="34" rx="11" fill="#0f172a" stroke="#f43f5e" stroke-opacity="0.45"/>
+    <polygon points="694,207 686,217 692,217 690,225 699,214 693,214" fill="#fb7185"/>
+    <text x="758" y="219" text-anchor="middle">Refleks Arenası</text>
   </g>
 </svg>

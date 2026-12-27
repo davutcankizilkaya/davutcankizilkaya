@@ -1,0 +1,55 @@
+<svg width="860" height="216" viewBox="0 0 860 216" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skBg" x1="0" y1="0" x2="860" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080d1a"/>
+      <stop offset="100%" stop-color="#0d152a"/>
+    </linearGradient>
+    <linearGradient id="barCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="barViolet" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="858" height="214" rx="16" fill="url(#skBg)" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="28" y="34" fill="#38bdf8" font-family="Consolas, 'JetBrains Mono', monospace" font-size="12" font-weight="700" letter-spacing="1.6">CORE TECH STACK &amp; ENGINEERING FOCUS</text>
+
+  <!-- Left Column -->
+  <g font-family="Segoe UI, Inter, system-ui, sans-serif">
+    <text x="28" y="68" fill="#f8fafc" font-size="14" font-weight="700">C / C++</text>
+    <text x="404" y="68" text-anchor="end" fill="#94a3b8" font-size="12" font-family="Consolas, monospace">Algoritmalar &amp; Sistem</text>
+    <rect x="28" y="77" width="376" height="8" rx="4" fill="#1e293b"/>
+    <rect x="28" y="77" width="330" height="8" rx="4" fill="url(#barCyan)"/>
+
+    <text x="28" y="122" fill="#f8fafc" font-size="14" font-weight="700">C# &amp; Nesne Tabanlı Programlama</text>
+    <text x="404" y="122" text-anchor="end" fill="#94a3b8" font-size="12" font-family="Consolas, monospace">OOP &amp; Unity</text>
+    <rect x="28" y="131" width="376" height="8" rx="4" fill="#1e293b"/>
+    <rect x="28" y="131" width="318" height="8" rx="4" fill="url(#barViolet)"/>
+
+    <text x="28" y="176" fill="#f8fafc" font-size="14" font-weight="700">Python</text>
+    <text x="404" y="176" text-anchor="end" fill="#94a3b8" font-size="12" font-family="Consolas, monospace">Otomasyon &amp; Veri Yapıları</text>
+    <rect x="28" y="185" width="376" height="8" rx="4" fill="#1e293b"/>
+    <rect x="28" y="185" width="305" height="8" rx="4" fill="url(#barCyan)"/>
+  </g>
+
+  <!-- Right Column -->
+  <g font-family="Segoe UI, Inter, system-ui, sans-serif">
+    <text x="456" y="68" fill="#f8fafc" font-size="14" font-weight="700">HTML5 / CSS3 / JavaScript</text>
+    <text x="832" y="68" text-anchor="end" fill="#94a3b8" font-size="12" font-family="Consolas, monospace">Modern Web Arayüz</text>
+    <rect x="456" y="77" width="376" height="8" rx="4" fill="#1e293b"/>
+    <rect x="456" y="77" width="322" height="8" rx="4" fill="url(#barViolet)"/>
+
+    <text x="456" y="122" fill="#f8fafc" font-size="14" font-weight="700">Unity Game Engine</text>
+    <text x="832" y="122" text-anchor="end" fill="#94a3b8" font-size="12" font-family="Consolas, monospace">2D / 3D Oyun Geliştirme</text>
+    <rect x="456" y="131" width="376" height="8" rx="4" fill="#1e293b"/>
+    <rect x="456" y="131" width="286" height="8" rx="4" fill="url(#barCyan)"/>
+
+    <text x="456" y="176" fill="#f8fafc" font-size="14" font-weight="700">Git / GitHub &amp; CI/CD</text>
+    <text x="832" y="176" text-anchor="end" fill="#94a3b8" font-size="12" font-family="Consolas, monospace">Pages &amp; Actions</text>
+    <rect x="456" y="185" width="376" height="8" rx="4" fill="#1e293b"/>
+    <rect x="456" y="185" width="310" height="8" rx="4" fill="url(#barViolet)"/>
+  </g>
+</svg>

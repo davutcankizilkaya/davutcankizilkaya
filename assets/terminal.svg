@@ -1,0 +1,41 @@
+<svg width="860" height="260" viewBox="0 0 860 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="termBg" x1="0" y1="0" x2="860" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080d1a"/>
+      <stop offset="100%" stop-color="#0c1427"/>
+    </linearGradient>
+    <style>
+      .blink { animation: blinkAnim 1s step-end infinite; }
+      @keyframes blinkAnim { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="858" height="258" rx="16" fill="url(#termBg)" stroke="#1e293b" stroke-width="1.8"/>
+
+  <!-- Terminal Header -->
+  <path d="M1 17 C1 8.2 8.2 1 17 1 H843 C851.8 1 859 8.2 859 17 V38 H1 Z" fill="#111a2e"/>
+  <line x1="1" y1="38" x2="859" y2="38" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="24" cy="20" r="6" fill="#f43f5e"/>
+  <circle cx="44" cy="20" r="6" fill="#facc15"/>
+  <circle cx="64" cy="20" r="6" fill="#10b981"/>
+  <text x="430" y="24" text-anchor="middle" fill="#94a3b8" font-family="Consolas, 'JetBrains Mono', monospace" font-size="12.5" font-weight="600">davut@zbeu:~/profile — zsh</text>
+
+  <!-- Command Line -->
+  <g font-family="Consolas, 'JetBrains Mono', monospace" font-size="14">
+    <text x="28" y="68" fill="#10b981" font-weight="700">➜</text>
+    <text x="48" y="68" fill="#38bdf8" font-weight="700">~</text>
+    <text x="68" y="68" fill="#f8fafc">cat developer.json</text>
+
+    <text x="28" y="96" fill="#64748b">{</text>
+    <text x="50" y="118" fill="#38bdf8">"name"</text><text x="165" y="118" fill="#94a3b8">:</text><text x="182" y="118" fill="#a7f3d0">"Davut Can Kızılkaya",</text>
+    <text x="50" y="140" fill="#38bdf8">"role"</text><text x="165" y="140" fill="#94a3b8">:</text><text x="182" y="140" fill="#a7f3d0">"Bilgisayar Mühendisi",</text>
+    <text x="50" y="162" fill="#38bdf8">"university"</text><text x="165" y="162" fill="#94a3b8">:</text><text x="182" y="162" fill="#a7f3d0">"Zonguldak Bülent Ecevit Üniversitesi",</text>
+    <text x="50" y="184" fill="#38bdf8">"stack"</text><text x="165" y="184" fill="#94a3b8">:</text><text x="182" y="184" fill="#fde68a">["C", "C++", "C#", "Python", "HTML5", "Unity"],</text>
+    <text x="50" y="206" fill="#38bdf8">"highlights"</text><text x="165" y="206" fill="#94a3b8">:</text><text x="182" y="206" fill="#c4b5fd">"https://davutcankizilkaya.github.io/-Highlights/"</text>
+    <text x="28" y="228" fill="#64748b">}</text>
+
+    <text x="28" y="248" fill="#10b981" font-weight="700">➜</text>
+    <text x="48" y="248" fill="#38bdf8" font-weight="700">~</text>
+    <rect x="68" y="235" width="9" height="16" rx="2" fill="#38bdf8" class="blink"/>
+  </g>
+</svg>

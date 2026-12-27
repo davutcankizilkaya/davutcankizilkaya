@@ -1,0 +1,35 @@
+<svg width="860" height="86" viewBox="0 0 860 86" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ctaBg" x1="0" y1="0" x2="860" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071928"/>
+      <stop offset="50%" stop-color="#0a2426"/>
+      <stop offset="100%" stop-color="#131632"/>
+    </linearGradient>
+    <linearGradient id="ctaBorder" x1="0" y1="0" x2="860" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="btnGrad" x1="650" y1="20" x2="834" y2="66" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="857" height="83" rx="16" fill="url(#ctaBg)" stroke="url(#ctaBorder)" stroke-width="2"/>
+
+  <!-- Gamepad Vector Icon -->
+  <rect x="24" y="20" width="46" height="46" rx="12" fill="#10b981" fill-opacity="0.14" stroke="#10b981" stroke-opacity="0.5"/>
+  <path d="M36 45 C36 39 39 36 44 36 H50 C55 36 58 39 58 45 L59 50 C59.4 52 57.6 53.5 55.8 52.5 L52 50 H42 L38.2 52.5 C36.4 53.5 34.6 52 35 50 Z" stroke="#34d399" stroke-width="2" fill="none"/>
+  <path d="M41 43 H45 M43 41 V45" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="52" cy="42" r="1.4" fill="#f43f5e"/>
+  <circle cx="54.5" cy="44.5" r="1.4" fill="#38bdf8"/>
+
+  <!-- Text -->
+  <text x="86" y="40" fill="#f8fafc" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="18.5" font-weight="800">İnteraktif Giriş Ekranı &amp; 4 Oyunlu Arcade Salonu</text>
+  <text x="86" y="61" fill="#94a3b8" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13" font-weight="500">Neon Yılan, Tuğla Kırma, Hafıza Matrisi ve Refleks Arenasını tarayıcıda anında oyna</text>
+
+  <!-- Right Action Pill -->
+  <rect x="656" y="21" width="180" height="44" rx="12" fill="url(#btnGrad)"/>
+  <text x="746" y="48" text-anchor="middle" fill="#041018" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="14.5" font-weight="800" letter-spacing="0.4">CANLI OYNA  →</text>
+</svg>
